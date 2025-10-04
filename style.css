@@ -1,0 +1,191 @@
+/* Reset */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+/* 1. Cabeçalho fixo */
+header {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+background: #696969;
+color: white;
+padding: 15px;
+text-align: center;
+z-index: 1000;
+}
+h1 img
+{
+  width: 30px; /* exemplo de tamanho */
+  height:auto;
+}
+
+
+/* Espaço para não ficar por cima do conteúdo */
+body {
+padding-top: 65px;
+font-family: Arial, sans-serif;
+}
+
+.logo {
+  transition: 0.3s; /* tempo de transição da logo*/
+}
+.logo:hover {
+  content: url('logobranca.png'); /* logo que fica branca */
+}
+
+/* 2. Menu lateral */
+.menu {
+float: left;
+width: 10%;
+height: 100vh;
+background: #adadad;
+padding: 10px;
+margin: 0px;
+display: flex;
+justify-content: center;
+}
+
+.menu ul {
+list-style: none;
+}
+a{
+  text-decoration: none;
+  color: white;
+}
+
+.menu ul li {
+margin: 15px;
+padding: 10px;
+background: #696969;
+cursor: pointer;
+border-radius: 7px;
+text-align: center;
+transition: 2s;
+}
+
+/* 3. Conteúdo principal */
+main {
+margin-left: 22%;
+padding: 20px;
+}
+div {
+  inline-size: 100%;
+}
+
+.img1 {
+max-width: 15%;
+height: auto;
+border-radius: 15px;
+position:center;
+top: 110px;
+  }
+
+.img1:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+  content: url("img/ip172.webp"); /* troca a imagem quando passa o mouse */
+
+}
+
+.img2 {
+max-width: 14%;
+height: auto;
+border-radius: 15px;
+position:center;
+top: 110px;
+  }
+.img2:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+  content: url("img/headset2.png"); /* troca a imagem quando passa o mouse */
+
+}
+
+.img3 {
+max-width: 14%;
+height: auto;
+border-radius: 15px;
+position:center;
+top: 110px;
+  }
+.img3:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+  content: url("img/mac1.webp"); /* troca a imagem quando passa o mouse */
+
+}
+
+
+/* 4. Caixa de texto rolável */
+.caixa-texto1 {
+  position: absolute;
+  top: 120px;   /* distância do topo */
+  left: 1000px;  /* distância da esquerda */
+  width: 700px;
+  height: 200px;
+  border: 1px solid #1d1c1c;
+  border-radius: 9px;
+  overflow: auto;
+  padding: 10px;
+}
+.caixa-texto2 {
+  position: absolute;
+  top: 350px;   /* distância do topo */
+  left: 1000px;  /* distância da esquerda */
+  width: 700px;
+  height: 200px;
+  border: 1px solid #1d1c1c;
+  border-radius: 9px;
+  overflow: auto;
+  padding: 10px;
+}
+.caixa-texto3 {
+  position: absolute;
+  top: 580px;   /* distância do topo */
+  left: 1000px;  /* distância da esquerda */
+  width: 700px;
+  height: 200px;
+  border: 1px solid #1d1c1c;
+  border-radius: 9px;
+  overflow: auto;
+  padding: 10px;
+}
+
+
+/* 5. Rodapé fixo */
+footer {
+position: fixed;
+bottom: 0px;
+width: 100%;
+background: #696969;
+color: rgb(255, 255, 255);
+text-align: center;
+padding: 10px;
+}
+
+
+div.contato {
+  position: absolute;
+  top: 120px;   /* distância do topo */
+  left: 810px;  /* distância da esquerda */
+  width: 600px;
+  height: 700px;
+  border-radius: 9px;
+  overflow: auto;
+  padding: 100px;
+  text-align: center;       /* centraliza o texto horizontalmente */
+  color: white;             /* cor da letra */
+  background-color: gray;   /* cor de fundo */
+}
+
+
+.logo2 {
+  width: 340px; /* exemplo de tamanho */
+  height: auto;
+  margin-top: 70px; /* aumenta o espaço acima da imagem */
+  border-radius: 15px;
+}
